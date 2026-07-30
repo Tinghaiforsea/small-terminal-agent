@@ -1,0 +1,4 @@
+{"task_id":"inspect_tasks","instruction":"Inspect the benchmark task file and report where it lives.","expected":"benchmarks/tasks.jsonl"}
+{"task_id":"read_me","instruction":"Read the project README and summarize the purpose in one sentence.","expected":"small terminal agent"}
+{"task_id":"search_tool","instruction":"Search the codebase for the word 'ToolRegistry' and identify the file that defines it.","expected":"small_agent/tools.py"}
+
